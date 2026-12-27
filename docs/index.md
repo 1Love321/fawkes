@@ -4,7 +4,7 @@
 > from the latest `scripts/validate-golden-path-*.sh` reports. Regenerated nightly and
 > on-demand by `.github/workflows/golden-path-verification.yml`.
 >
-> Last run: 2026-12-26T09:13:42Z — [workflow run](https://github.com/uFawkes/fawkes/actions/runs/51926645047)
+> Last run: 2026-12-27T02:13:36Z — [workflow run](https://github.com/uFawkes/fawkes/actions/runs/52042859811)
 
 | Plane | Status | Passed / Total | Last Checked |
 |---|---|---|---|
@@ -37,10 +37,10 @@ oldest first (🟢 passed, 🔴 failed or tested nothing, ⚪ no run); the weekl
 
 | Suite | Environment | Result | Passed | Failed | Skipped | Run | Finished | Last 7 nights |
 |---|---|---|---|---|---|---|---|---|
-| golden-path-verification | staging | 🟢 passed | 126 | 0 | 0 | [run](https://github.com/uFawkes/fawkes/actions/runs/51926340271) | 2026-12-26T09:13:17Z | ⚪🟢🟢🟢🟢🟢🟢 |
-| aks-smoke | staging | 🟢 passed | 33 | 0 | 7 | [run](https://github.com/uFawkes/fawkes/actions/runs/51856852186) | 2026-12-25T22:23:05Z | ⚪🔴🟢🟢🔴🟢⚪ |
-| release-gate-lan | dev | 🔴 failed | 42 | 1 | 6 | [run](https://github.com/uFawkes/fawkes/actions/runs/51781408261) | 2026-12-25T11:58:41Z | ⚪⚪🟢🟢🟢🔴⚪ |
-| lan-smoke-report | dev | 🔴 failed | 109 | 2 | 20 | [run](https://github.com/uFawkes/fawkes/actions/runs/51785199847) | 2026-12-25T12:29:55Z | ⚪⚪🔴🟢🟢🔴⚪ |
+| golden-path-verification | staging | 🟢 passed | 126 | 0 | 0 | [run](https://github.com/uFawkes/fawkes/actions/runs/51926340271) | 2026-12-26T09:13:17Z | 🟢🟢🟢🟢🟢🟢⚪ |
+| aks-smoke | staging | 🟢 passed | 33 | 0 | 7 | [run](https://github.com/uFawkes/fawkes/actions/runs/51856852186) | 2026-12-25T22:23:05Z | 🔴🟢🟢🔴🟢⚪⚪ |
+| release-gate-lan | dev | 🔴 failed | 43 | 2 | 4 | [run](https://github.com/uFawkes/fawkes/actions/runs/52042767749) | 2026-12-27T02:13:12Z | ⚪🟢🟢🟢🔴⚪🔴 |
+| lan-smoke-report | dev | 🔴 failed | 109 | 2 | 20 | [run](https://github.com/uFawkes/fawkes/actions/runs/51785199847) | 2026-12-25T12:29:55Z | ⚪🔴🟢🟢🔴⚪⚪ |
 | golden-path-acceptance | staging | 🟢 passed | 27 | 0 | 0 | [run](https://github.com/uFawkes/fawkes/actions/runs/51058301197) | 2026-12-22T12:36:20Z | 🟢 week of 2026-12-22 |
 | member-journeys | — | ⚪ no data | | | | | never | |
 

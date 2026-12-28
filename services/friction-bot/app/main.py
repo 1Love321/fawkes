@@ -146,7 +146,7 @@ def parse_friction_command(text: str) -> dict[str, str]:
     return result
 
 
-@app.get("/health")
+@app.get("/health-seeded-fault")  # SEEDED FAULT for #3770, do not merge
 def health_check():
     """Health check endpoint."""
     return {

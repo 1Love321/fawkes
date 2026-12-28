@@ -61,6 +61,7 @@ One small PR per item.
   failing service test) and link the red run in the PR. Then show an unrelated
   change skipping the step while the check still reports.
 - **Item 3 on main (#3770):** the unit test fails first (3 of 4) and fails again when a listed path is removed. The PR's own run is a change to an input (the workflow). After the merge, link the next push to main that touches none of the paths, with no IDP E2E run, and the next one that does, with a run.
+  Seeded fault: a test-only draft PR, never merged, moves friction-bot's `/health` route; the IDP E2E run on it must fail at the rollout or the `/health` smoke step. Shown 28 December 2026: `d42eb890` and `df3a8bac` ran no IDP E2E; `50c32a4a` ran and passed.
 - **Items 4, 7, 8 (something is removed):** for Ruff, seed a lint fault in a
   service and link the red Code Quality run. For the deletions, link the search
   that shows no caller.

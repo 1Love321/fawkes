@@ -1,0 +1,29 @@
+{
+  "plane": "observability",
+  "test_name": "Golden Path - Observability Plane",
+  "timestamp": "2026-12-28T02:43:28Z",
+  "service": "nodejs-fawkes-path",
+  "summary": {
+    "total": 3,
+    "passed": 2,
+    "failed": 1,
+    "pass_rate": "66.67%"
+  },
+  "results": [
+    {
+      "name": "Tempo Reachable",
+      "status": "PASS",
+      "message": "Tempo query API responded"
+    },
+    {
+      "name": "Tempo Traces",
+      "status": "PASS",
+      "message": "Found 5 recent trace(s) for service 'nodejs-fawkes-path'"
+    },
+    {
+      "name": "Prometheus Reachable",
+      "status": "FAIL",
+      "message": "Could not reach Prometheus query API via port-forward"
+    }
+  ]
+}

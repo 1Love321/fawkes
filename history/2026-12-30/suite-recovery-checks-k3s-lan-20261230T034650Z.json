@@ -1,0 +1,14 @@
+{
+  "suite": "recovery-checks",
+  "environment": "k3s-lan",
+  "run_url": "https://github.com/uFawkes/fawkes/actions/runs/52673301868",
+  "started_at": "2026-12-30T03:44:07Z",
+  "finished_at": "2026-12-30T03:46:50Z",
+  "conclusion": "success",
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  }
+}

@@ -2,11 +2,10 @@
 # These existing skills do not yet conform to the canonical schema.
 # New skills must pass without being listed.
 # To graduate a skill: fix its SKILL.md and remove it from this list.
-# Count: 22
+# Count: 19
 
 auto-correct
 chaos-injection
-cluster-chaos
 cluster-drift
 coordination
 cross-cluster-detection
@@ -17,8 +16,6 @@ gitops-drift-chaos
 gitops-repo
 multi-cluster-ops
 network
-node-failure
-pod-failure
 process
 registry
 repo-drift

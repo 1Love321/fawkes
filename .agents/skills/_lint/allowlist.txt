@@ -11,9 +11,6 @@ coordination
 cross-cluster-detection
 error-budget
 execution
-failure-modes
-gitops-drift-chaos
-gitops-repo
 multi-cluster-ops
 node-failure
 pod-failure

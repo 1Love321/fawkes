@@ -186,6 +186,9 @@ def test_the_probe_is_small_and_hardened() -> None:
     pod = job["template"]["spec"]
     assert pod["automountServiceAccountToken"] is False
     assert pod["securityContext"]["runAsNonRoot"] is True
+    # Trivy KSV-0020 and KSV-0021 (owner, 30 Dec 2026): a user and group above 10000, so no host account matches.
+    assert pod["securityContext"]["runAsUser"] > 10000
+    assert pod["securityContext"]["runAsGroup"] > 10000
     container = _container(cron)
     assert re.search(r":[\w.]+@sha256:[0-9a-f]{64}$", container["image"]), "pin the image by tag and digest"
     assert set(container["resources"]["limits"]) == {"cpu", "memory"}

@@ -2,7 +2,7 @@
 # These existing skills do not yet conform to the canonical schema.
 # New skills must pass without being listed.
 # To graduate a skill: fix its SKILL.md and remove it from this list.
-# Count: 19
+# Count: 14
 
 auto-correct
 cluster-chaos
@@ -11,14 +11,9 @@ coordination
 cross-cluster-detection
 error-budget
 execution
-failure-modes
-gitops-drift-chaos
-gitops-repo
 multi-cluster-ops
 node-failure
 pod-failure
-registry
-repo-drift
 runbook-automation
 selection
 slo-management

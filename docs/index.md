@@ -4,30 +4,30 @@
 > from the latest `scripts/validate-golden-path-*.sh` reports. Regenerated nightly and
 > on-demand by `.github/workflows/golden-path-verification.yml`.
 >
-> Last run: 2026-12-31T03:23:23Z — [workflow run](https://github.com/uFawkes/fawkes/actions/runs/52893409737)
+> Last run: 2026-12-31T03:32:26Z — [workflow run](https://github.com/uFawkes/fawkes/actions/runs/52894543134)
 
 | Plane | Status | Passed / Total | Last Checked |
 |---|---|---|---|
-| devex (java-fawkes-path) | 🟡 partial | 3/5 | 2026-12-30T09:40:08Z |
-| devex (nodejs-fawkes-path) | 🟡 partial | 3/5 | 2026-12-30T09:39:25Z |
-| devex (python-fawkes-path) | 🟡 partial | 3/5 | 2026-12-30T09:40:52Z |
-| dora | 🟢 all passed | 2/2 | 2026-12-30T09:41:19Z |
-| gitops (java-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-30T09:40:11Z |
-| gitops (nodejs-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-30T09:39:28Z |
-| gitops (python-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-30T09:40:55Z |
-| observability (java-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-30T09:40:21Z |
-| observability (nodejs-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-30T09:39:38Z |
-| observability (python-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-30T09:41:06Z |
-| pipeline (java-fawkes-path) | 🟢 all passed | 9/9 | 2026-12-30T09:40:25Z |
-| pipeline (nodejs-fawkes-path) | 🟢 all passed | 9/9 | 2026-12-30T09:39:41Z |
-| pipeline (python-fawkes-path) | 🟢 all passed | 9/9 | 2026-12-30T09:41:09Z |
-| progressive-delivery | 🟢 all passed | 7/7 | 2026-12-30T09:41:20Z |
-| resources (java-fawkes-path) | 🟢 all passed | 5/5 | 2026-12-30T09:40:27Z |
-| resources (nodejs-fawkes-path) | 🟢 all passed | 5/5 | 2026-12-30T09:39:43Z |
-| resources (python-fawkes-path) | 🟢 all passed | 7/7 | 2026-12-30T09:41:13Z |
-| security (java-fawkes-path) | 🟢 all passed | 4/4 | 2026-12-30T09:40:32Z |
-| security (nodejs-fawkes-path) | 🟢 all passed | 4/4 | 2026-12-30T09:39:46Z |
-| security (python-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-30T09:41:18Z |
+| devex (java-fawkes-path) | 🟡 partial | 3/5 | 2026-12-31T03:29:43Z |
+| devex (nodejs-fawkes-path) | 🟡 partial | 3/5 | 2026-12-31T03:30:30Z |
+| devex (python-fawkes-path) | 🟡 partial | 3/5 | 2026-12-31T03:31:13Z |
+| dora | 🟢 all passed | 2/2 | 2026-12-31T03:31:41Z |
+| gitops (java-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-31T03:29:46Z |
+| gitops (nodejs-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-31T03:30:33Z |
+| gitops (python-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-31T03:31:16Z |
+| observability (java-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-31T03:29:57Z |
+| observability (nodejs-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-31T03:30:44Z |
+| observability (python-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-31T03:31:27Z |
+| pipeline (java-fawkes-path) | 🟢 all passed | 9/9 | 2026-12-31T03:30:00Z |
+| pipeline (nodejs-fawkes-path) | 🟢 all passed | 9/9 | 2026-12-31T03:30:47Z |
+| pipeline (python-fawkes-path) | 🟢 all passed | 9/9 | 2026-12-31T03:31:30Z |
+| progressive-delivery | 🟢 all passed | 7/7 | 2026-12-31T03:31:41Z |
+| resources (java-fawkes-path) | 🟢 all passed | 5/5 | 2026-12-31T03:30:02Z |
+| resources (nodejs-fawkes-path) | 🟢 all passed | 5/5 | 2026-12-31T03:30:49Z |
+| resources (python-fawkes-path) | 🟢 all passed | 7/7 | 2026-12-31T03:31:34Z |
+| security (java-fawkes-path) | 🟢 all passed | 4/4 | 2026-12-31T03:30:08Z |
+| security (nodejs-fawkes-path) | 🟢 all passed | 4/4 | 2026-12-31T03:30:52Z |
+| security (python-fawkes-path) | 🟢 all passed | 8/8 | 2026-12-31T03:31:40Z |
 
 ## Nightly suites
 
@@ -37,7 +37,7 @@ oldest first (🟢 passed, 🔴 failed or tested nothing, ⚪ no run); the weekl
 
 | Suite | Environment | Result | Passed | Failed | Skipped | Run | Finished | Last 7 nights |
 |---|---|---|---|---|---|---|---|---|
-| golden-path-verification | staging | 🟢 passed | 126 | 0 | 0 | [run](https://github.com/uFawkes/fawkes/actions/runs/52722542628) | 2026-12-30T09:41:37Z | 🟢🟢🔴🔴🔴🟢⚪ |
+| golden-path-verification | staging | 🟢 passed | 126 | 0 | 0 | [run](https://github.com/uFawkes/fawkes/actions/runs/52894196079) | 2026-12-31T03:32:00Z | 🟢🟢🔴🔴🔴🟢🟢 |
 | aks-smoke | staging | 🟢 passed | 32 | 0 | 7 | [run](https://github.com/uFawkes/fawkes/actions/runs/52671806806) | 2026-12-30T03:33:29Z | 🟢⚪🔴🔴🔴🟢⚪ |
 | release-gate-lan | dev | 🔴 tested nothing | 0 | 0 | 0 | [run](https://github.com/uFawkes/fawkes/actions/runs/52893335568) | 2026-12-31T03:22:57Z | 🔴⚪🔴🔴🟢🟢🔴 |
 | lan-smoke-report | dev | 🟢 passed | 112 | 0 | 18 | [run](https://github.com/uFawkes/fawkes/actions/runs/52672284244) | 2026-12-30T03:36:55Z | 🔴⚪🔴🔴🟢🟢⚪ |
